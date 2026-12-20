@@ -54,6 +54,7 @@ h2{font-family:var(--fh);font-weight:600;color:var(--green-deep);font-size:21px;
 .dot.solo{background:var(--sand)}
 .dest .name{font-weight:600;font-size:15.5px}
 .dest .meta{color:var(--muted);font-size:13px}
+.dest .meta a.site{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .flags{font-size:18px;letter-spacing:2px;margin-inline-end:6px}
 .pill{display:inline-block;background:#F2EEE4;border-radius:11px;padding:1px 9px;font-size:11.5px;color:#4A453D;margin-inline-start:6px;vertical-align:1px}
 .pill.todo{background:var(--red);color:#fff;font-weight:500}
@@ -257,7 +258,7 @@ const trips = [
   {y:'2024', flags:'🇫🇷🇮🇹🇭🇷🇸🇮', name:'צרפת, איטליה, קרואטיה וסלובניה', meta:'4/8 עד 21/8 · מרסיי, ניס, טורינו, ונציה, פולה, לובליאנה · הקטע בפולה עם נדב, תמר, יואב ודפנה', who:'DRGAM'},
   {y:'2025', flags:'🇨🇭', name:'ציריך, שוויץ', meta:'24/4 עד 2/5 · אצל נדב ותמר', who:'DRGAM'},
   {y:'2025', flags:'🇵🇱🇹🇼🇰🇷', name:'פולין, טאיוואן ודרום קוריאה', meta:'23/9 עד 13/10 · ורשה, טאיפיי, סיאול', who:'DRGAM', pill:'היקר ביותר'},
-  {y:'2026', flags:'🇷🇴', name:'רומניה', meta:'31/7 עד 15/8 · בוקרשט, סינאיה, פויאנה מארולוי · עם נדב, תמר, יואב, דפנה, יעל, שחר, אריאל, הלל, אלעד ושאול', who:'DRGAM', pill:'מתוכנן', future:true},
+  {y:'2026', flags:'🇷🇴', name:'רומניה', meta:'31/7 עד 15/8 · בוקרשט, סינאיה, פויאנה מארולוי · עם נדב, תמר, יואב, דפנה, יעל, שחר, אריאל, הלל, אלעד ושאול', who:'DRGAM', pill:'מתוכנן', future:true, site:'https://transyl-vacation.lovable.app'},
 ];
 const solo = [
   {y:'2024', flags:'🇭🇺', name:'בודפשט, הונגריה', meta:'דצמבר · דנה, לילך וגפן', who:'DG', ms:'בת המצווה של גפן', pill:'להשלים', todo:true},
@@ -406,7 +407,7 @@ function row(t, kind){
     <div class="yrcell"><span class="yr${ycls}">${t.y}</span><span class="dot${cls}"></span></div>
     <div class="dest">
       <div class="name"><span class="flags">${t.flags}</span>${t.name}${t.pill?`<span class="${pillCls}">${t.pill}</span>`:''}</div>
-      <div class="meta">${t.meta}${t.cost?` · <span class="cost">${t.cost}</span>`:''}${t.ms?`<span class="milestone">${t.ms}</span>`:''}</div>
+      <div class="meta">${t.meta}${t.cost?` · <span class="cost">${t.cost}</span>`:''}${t.site?` · <a class="site" href="${t.site}" target="_blank" rel="noopener">אתר הטיול</a>`:''}${t.ms?`<span class="milestone">${t.ms}</span>`:''}</div>
     </div>
   </div>`;
 }
