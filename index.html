@@ -258,7 +258,7 @@ const trips = [
   {y:'2024', flags:'🇫🇷🇮🇹🇭🇷🇸🇮', name:'צרפת, איטליה, קרואטיה וסלובניה', meta:'4/8 עד 21/8 · מרסיי, ניס, טורינו, ונציה, פולה, לובליאנה · הקטע בפולה עם נדב, תמר, יואב ודפנה', who:'DRGAM'},
   {y:'2025', flags:'🇨🇭', name:'ציריך, שוויץ', meta:'24/4 עד 2/5 · אצל נדב ותמר', who:'DRGAM'},
   {y:'2025', flags:'🇵🇱🇹🇼🇰🇷', name:'פולין, טאיוואן ודרום קוריאה', meta:'23/9 עד 13/10 · ורשה, טאיפיי, סיאול', who:'DRGAM', pill:'היקר ביותר'},
-  {y:'2026', flags:'🇷🇴', name:'רומניה', meta:'31/7 עד 15/8 · בוקרשט, סינאיה, פויאנה מארולוי · עם נדב, תמר, יואב, דפנה, יעל, שחר, אריאל, הלל, אלעד ושאול', who:'DRGAM', pill:'מתוכנן', future:true, site:'https://transyl-vacation.lovable.app'},
+  {y:'2026', flags:'🇷🇴', name:'רומניה', meta:'31/7 עד 15/8 · בוקרשט, סינאיה, פויאנה מארולוי · עם נדב, תמר, יואב, דפנה, יעל, שחר, אריאל, הלל, אלעד ושאול', who:'DRGAM', site:'https://transyl-vacation.lovable.app'},
 ];
 const solo = [
   {y:'2024', flags:'🇭🇺', name:'בודפשט, הונגריה', meta:'דצמבר · דנה, לילך וגפן', who:'DG', ms:'בת המצווה של גפן', pill:'להשלים', todo:true},
@@ -315,6 +315,7 @@ const D = [
   {label:'2023', sub:'פולין',        tl:'פולין',                           days:30, flights:6962,  accom:15455, car:2874, other:25944},
   {label:'2024', sub:'אירופה',       tl:'צרפת, איטליה, קרואטיה, סלובניה',  days:18, flights:12001, accom:15081, car:8313, other:29722},
   {label:'2025', sub:'אסיה',         tl:'פולין, טאיוואן, קוריאה',          days:21, flights:16068, accom:22779, car:0,    other:29738},
+  {label:'2026', sub:'רומניה',       tl:'רומניה',                          days:16, flights:8115,  accom:7907,  car:2130, other:23336},
 ];
 D.forEach(d=>{ d.total=d.flights+d.accom+d.car+d.other; d.perDay=Math.round(d.total/d.days); });
 
